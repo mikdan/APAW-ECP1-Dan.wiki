@@ -1,1 +1,8 @@
-holla
+# Patrón Strategy
+![imagen](http://www.juntadeandalucia.es/servicios/madeja/sites/default/files/imagecache/wysiwyg_imageupload_big/wysiwyg_imageupload/10/PatronEstrategia.jpg)
+
+Este patrón de diseño que permite el objeto tener uno cierto comportamiento, en diferentes escenarios el comportamiento tiene una implementación diferente que depende las necesidades. el patron que encapsula una serie de algoritmos en las clases correspondientes, y estas clases implementan la misma interfaz, que se puede reemplazar entre sí. La estrategia es generalmente una interfaz y el objetivo es definir la especificación, que generalmente no contiene lógica. Para evitar la duplicación de código, usamos a menudo clases abstractas para servir como el rol de Estrategia, en el cual el código público está encapsulado, por lo que en muchos escenarios.
+
+* Clase de encapsulación: también llamado contexto, el segundo paquete de la estrategia, el propósito es evitar el módulo de alto nivel en la llamada directa a la estrategia.
+* Estrategia abstracta: usualmente una interfaz, cuando la implementación de las diferentes clases en la existencia de la lógica de repetición, luego usa la clase abstracta para encapsular esta parte del código público, esta vez, el modelo de estrategia se parece más a un modo de método de plantilla.
+* Estrategias específicas: los roles de políticas específicos suelen ser atendidos por un conjunto de clases que encapsulan algoritmos que pueden reemplazarse libremente según sea necesario.
